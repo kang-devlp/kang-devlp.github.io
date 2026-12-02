@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Sigil kang.devlp">
+  <defs>
+    <linearGradient id="kdBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1013"/>
+      <stop offset="100%" stop-color="#050708"/>
+    </linearGradient>
+    <linearGradient id="kdGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3df9b"/>
+      <stop offset="100%" stop-color="#b69142"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#kdBg)" stroke="url(#kdGold)" stroke-width="2"/>
+  <path d="M32 11L53 32 32 53 11 32Z" fill="none" stroke="rgba(227,199,122,0.35)" stroke-width="1.5"/>
+  <path d="M23 22v20M23 32l9-10M26 32l7 10" fill="none" stroke="#eef2f5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 22h4c4.2 0 7 3.6 7 10s-2.8 10-7 10h-4V22z" fill="none" stroke="url(#kdGold)" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="51" cy="13" r="2.5" fill="#34d399"/>
+</svg>

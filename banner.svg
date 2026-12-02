@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="kang.devlp — Silent Civic Engineering">
+  <defs>
+    <linearGradient id="obsidianBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050708"/>
+      <stop offset="55%" stop-color="#091014"/>
+      <stop offset="100%" stop-color="#040607"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="82%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#e3c77a" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#e3c77a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emeraldGlow" cx="15%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brassLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e3c77a" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#e3c77a" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="gridPat" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(227,199,122,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#obsidianBg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#gridPat)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#amberGlow)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#emeraldGlow)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="rgba(227,199,122,0.22)" stroke-width="1.5"/>
+
+  <!-- Geometric Constellation & Monogram Sigil (Right) -->
+  <g transform="translate(970, 160)" opacity="0.92">
+    <circle cx="0" cy="0" r="88" fill="none" stroke="rgba(227,199,122,0.18)" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="0" cy="0" r="62" fill="#0b1013" stroke="rgba(227,199,122,0.45)" stroke-width="1.5"/>
+    <path d="M0 -72L72 0 0 72 -72 0Z" fill="none" stroke="rgba(227,199,122,0.26)" stroke-width="1.2"/>
+    <path d="M-24 -26V26M-24 0L-2 -26M-16 0L1 26" fill="none" stroke="#eef2f5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M10 -26H20C31 -26 38 -15 38 0C38 15 31 26 20 26H10V-26Z" fill="none" stroke="#e3c77a" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="0" cy="-72" r="3.5" fill="#e3c77a"/>
+    <circle cx="72" cy="0" r="3.5" fill="#34d399"/>
+    <circle cx="-72" cy="0" r="2.5" fill="#9fb0bd"/>
+  </g>
+
+  <!-- Telemetry Header Pill -->
+  <g transform="translate(64, 58)">
+    <rect x="0" y="0" width="330" height="30" rx="15" fill="rgba(52,211,153,0.10)" stroke="rgba(52,211,153,0.34)" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4" fill="#34d399"/>
+    <text x="32" y="19" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.2">SYS // ANONYMOUS ARCHITECTURE</text>
+  </g>
+
+  <!-- Primary Title & Motto -->
+  <text x="64" y="152" fill="#eef2f5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2">kang.devlp</text>
+  <text x="64" y="192" fill="#e3c77a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600">&ldquo;It&apos;s not me — it&apos;s the algorithm.&rdquo;</text>
+
+  <line x1="64" y1="222" x2="760" y2="222" stroke="url(#brassLine)" stroke-width="1.5"/>
+
+  <text x="64" y="256" fill="#9fb0bd" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Silent Civic Web Engineering · WordPress Hardening · Edge Cache &amp; Open Standards</text>
+</svg>

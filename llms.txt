@@ -1,0 +1,20 @@
+# kang.devlp
+
+> Anonymous open-source builder & civic web systems architect. "It's not me — it's the algorithm."
+
+## Core Focus
+- Lightweight public-sector WordPress engineering (zero bloat, zero proprietary builders)
+- Web security & edge resilience (Content Security Policy Strict/Nonce, HMAC-SHA256 APIs, WAF/anti-bot hardening, edge caching)
+- Public accessibility & compliance automation (WCAG 2.2 AA, fast mobile UX, structured transparency portals)
+
+## Flagship Public Release
+- **Template Web PA WordPress | SINOVA Edition (`v3.0 — Canopus`)**
+  - Repository: https://github.com/kang-devlp/pa-wordpress-sinova-starter
+  - Project Landing Page: https://kang-devlp.github.io/pa-wordpress-sinova-starter/
+- **PA SINOVA Community Directory Worker** (Zero-PII Cloudflare Workers + KV Opt-In Telemetry)
+  - Source: https://github.com/kang-devlp/pa-wordpress-sinova-starter/tree/main/cloudflare-directory-worker
+
+## Verified Identity
+- GitHub Handle: `kang-devlp` (https://github.com/kang-devlp)
+- Profile Hub: https://kang-devlp.github.io/
+- License Policy: Open-source civic tooling (MIT) · strictly anonymous maintainer identity
