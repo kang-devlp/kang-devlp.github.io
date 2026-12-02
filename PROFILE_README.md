@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="banner.svg" alt="kang.devlp — Silent Civic Engineering" width="100%">
+<a href="https://kang-devlp.github.io/">
+  <img src="assets/kangdevlp-banner.jpg" alt="kangdevlp — Evolution Is Inevitable. Adapt. Overcome. Transcend." width="100%">
+</a>
 
 <br><br>
 
@@ -8,9 +10,9 @@
 
 <br><br>
 
-[![Portal](https://img.shields.io/badge/Portal-kang--devlp.github.io-0b1013?style=flat-square&logo=githubpages&logoColor=e3c77a)](https://kang-devlp.github.io/)
+[![Portal](https://img.shields.io/badge/Portal-kang--devlp.github.io-071426?style=flat-square&logo=githubpages&logoColor=38bdf8)](https://kang-devlp.github.io/)
 [![SINOVA Edition](https://img.shields.io/badge/Flagship-SINOVA_Edition_v3.0-064e3b?style=flat-square&logo=wordpress&logoColor=eef2f5)](https://kang-devlp.github.io/pa-wordpress-sinova-starter/)
-[![License](https://img.shields.io/badge/License-MIT-b69142?style=flat-square)](https://github.com/kang-devlp/pa-wordpress-sinova-starter/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-1e293b?style=flat-square)](https://github.com/kang-devlp/pa-wordpress-sinova-starter/blob/main/LICENSE)
 
 </div>
 
